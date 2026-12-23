@@ -1,0 +1,12 @@
+pandas
+geopandas
+shapely
+numpy
+matplotlib
+seaborn
+contextily
+scikit-learn
+folium
+pyproj
+requests
+notebook
